@@ -1,0 +1,30 @@
+
+    <div class="card cards">
+
+      <div class="card-header">
+        <img [src]="playerobj.imageUrl" alt="cricketer">
+      </div>
+
+
+      <div class="card-body">
+        
+      <span class="badge">{{ playerobj.role}}</span>
+
+      <h3>{{ playerobj.name }}</h3>
+
+      <p>🏟 Team: {{ playerobj.team }}</p>
+      <p>🎯 Role: {{ playerobj.role }}</p>
+      <p>🔥 Runs: {{ playerobj.runs }}</p>
+      </div>
+
+      <div class="card-footer d-flex justify-content-between">
+        <button (click)="onEdit(playerobj)" mat-mini-fab color="primary" >
+          <mat-icon>edit</mat-icon>
+        </button>
+        <button (click)="removeplay(playerobj.id)" mat-mini-fab color="warn" >
+          <mat-icon>delete</mat-icon>
+        </button>
+      </div>
+
+    </div>
+  

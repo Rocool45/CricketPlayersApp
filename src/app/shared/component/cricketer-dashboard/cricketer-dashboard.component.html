@@ -1,0 +1,14 @@
+ <div class="row">
+    <div class="col-12">
+      <h2 class="text-center mb-5">Add Cricketer
+       <button (click)="onOpenForm()" class="ml-2" mat-fab color="primary">
+          <mat-icon>add</mat-icon>
+        </button></h2>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-md-4 mb-4" *ngFor="let cricketer of playersArr">
+        <app-players-card [playerobj]="cricketer"> </app-players-card>
+    </div>
+  </div>
